@@ -1,0 +1,3 @@
+# Database Schema Design for Content Generation
+
+A well-designed database schema for content generation systems includes tables for personas (audience profiles with tone and reading level preferences), documents (ingested source materials with metadata), document chunks (individual text segments with embedding references), generation requests (topics with persona and platform selections), generated content (draft and final text with quality metrics), claims (extracted factual assertions with verification status), and citations (mappings from claims to source documents). Foreign key relationships ensure data integrity and enable detailed analysis of generation quality over time.

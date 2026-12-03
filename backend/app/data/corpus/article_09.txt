@@ -1,0 +1,3 @@
+# Content Quality Scoring Metrics
+
+Content quality scoring combines multiple metrics to evaluate generated text. The Flesch-Kincaid Grade Level measures readability by analyzing sentence length and syllable count, mapping to a US school grade level. The Flesch Reading Ease score ranges from 0-100, where higher scores indicate easier text. For AI-generated content, additional metrics include factuality (percentage of verifiable claims that are supported), citation coverage (percentage of claims with source attribution), audience alignment (how well the tone matches the target audience), and platform compliance (whether format constraints like word count and structure are met).

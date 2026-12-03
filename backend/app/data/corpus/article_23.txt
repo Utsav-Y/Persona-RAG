@@ -1,0 +1,3 @@
+# Platform-Specific Content Constraints
+
+Different publishing platforms have specific constraints that content must adhere to. Twitter/X limits tweets to 280 characters and threading requires numbered tweets. LinkedIn posts perform best at 150-300 words with 3-5 hashtags and a hook in the first line. Blog articles typically target 600-1200 words with H2/H3 heading structure. Product descriptions should be 80-150 words, benefit-led, and avoid first person. Newsletter emails need a subject line, preheader, 300-500 word body, and a single call-to-action. Automated constraint validation after generation ensures compliance.

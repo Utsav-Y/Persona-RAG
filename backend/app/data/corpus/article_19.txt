@@ -1,0 +1,3 @@
+# Citation Systems in AI-Generated Content
+
+Citation systems in AI-generated content provide traceability from generated claims back to their source documents. The typical implementation involves three steps: (1) extract atomic factual claims from the generated text, (2) match each claim to the source chunk(s) that support it using embedding similarity or LLM judgment, and (3) insert inline numeric markers like [1], [2] at the claim locations and build a structured reference list. Citation coverage (the percentage of factual claims with source attribution) is a key quality metric. Good citation systems improve user trust and enable fact-checking.

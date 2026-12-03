@@ -1,0 +1,3 @@
+# Building Evaluation Harnesses for AI Systems
+
+An evaluation harness is a testing framework that systematically measures an AI system's performance against defined metrics. For RAG systems, key metrics include hallucination rate (percentage of unsupported claims), factual accuracy, citation coverage, audience alignment, and composite quality scores. A baseline comparison (running the same queries through a plain LLM without RAG) demonstrates the value of the retrieval and verification pipeline. Evaluation harnesses should run a fixed set of test topics (typically 20+) and output structured reports in CSV or JSON format for analysis.

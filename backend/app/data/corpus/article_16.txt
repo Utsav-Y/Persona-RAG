@@ -1,0 +1,3 @@
+# Document Chunking Strategies for RAG
+
+Document chunking is the process of splitting large documents into smaller pieces for embedding and retrieval. Effective chunking strategies maintain semantic coherence while keeping chunks within a target token range (typically 500-800 tokens). Key approaches include fixed-size chunking (simple but may cut mid-sentence), sentence-boundary chunking (respects sentence boundaries), and semantic chunking (groups related sentences together). Overlap between chunks (typically 10-15%) ensures that information at chunk boundaries is not lost. Metadata such as document title, chunk index, and source URL should be preserved with each chunk.

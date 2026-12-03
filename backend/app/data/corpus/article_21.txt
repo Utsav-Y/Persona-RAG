@@ -1,0 +1,3 @@
+# The Importance of Grounded Generation
+
+Grounded generation refers to the practice of generating text that is explicitly based on provided evidence or context, rather than relying solely on a model's parametric knowledge. In RAG systems, grounding means including retrieved document chunks in the prompt and instructing the model to base its response only on that evidence. This dramatically reduces hallucinations because the model is constrained to information that has been verified and retrieved. Grounding instructions typically include phrases like 'base your response only on the provided context' and 'if the context does not contain relevant information, say so'.

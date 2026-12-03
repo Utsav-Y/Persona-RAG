@@ -1,0 +1,3 @@
+# Error Handling in AI Pipelines
+
+Robust error handling is critical in AI pipelines because multiple external services (LLM APIs, vector databases, embedding models) can fail independently. Key practices include: wrapping API calls in try/except blocks with meaningful error messages, implementing retry logic with exponential backoff for transient failures, validating LLM outputs (especially JSON parsing) with fallback behavior, and maintaining a degraded service mode where the pipeline can still function if non-critical steps fail. For example, if claim verification fails, the system should still return the generated content with a warning rather than failing entirely.

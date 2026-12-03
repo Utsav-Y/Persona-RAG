@@ -1,0 +1,3 @@
+# CORS Configuration for Full-Stack Applications
+
+Cross-Origin Resource Sharing (CORS) is a security mechanism that controls which domains can make requests to your API. In development, where the frontend (typically on localhost:5173 with Vite) and backend (on localhost:8000 with FastAPI) run on different ports, CORS must be explicitly configured. FastAPI provides CORSMiddleware that accepts a list of allowed origins. For development, allowing localhost origins is sufficient. In production, CORS should be restricted to the actual frontend domain. Proper CORS configuration prevents browser security errors when the React frontend makes API calls to the FastAPI backend.

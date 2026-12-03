@@ -1,0 +1,3 @@
+# Textstat Library for Readability Analysis
+
+Textstat is a Python library that provides functions for calculating various readability metrics from text. Key functions include flesch_reading_ease (returns 0-100 score), flesch_kincaid_grade (returns US grade level), gunning_fog (another grade-level metric), and automated_readability_index. These metrics analyze sentence length, word length, and syllable count to estimate text difficulty. In content generation systems, textstat enables automated quality scoring by comparing the actual readability of generated text against target levels defined in audience personas. The library requires the nltk package for tokenization.

@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: personarag-backend
+    env: python
+    region: singapore
+    plan: free
+    rootDir: .
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt
+    startCommand: python start.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: PYTHONPATH
+        value: backend
+      - key: QDRANT_URL
+        sync: false   # Set this manually in Render Dashboard
+      - key: QDRANT_API_KEY
+        sync: false   # Set this manually in Render Dashboard
+      - key: GROQ_API_KEYS
+        sync: false   # Set this manually in Render Dashboard
+      - key: QDRANT_COLLECTION_NAME
+        value: persona_rag_corpus

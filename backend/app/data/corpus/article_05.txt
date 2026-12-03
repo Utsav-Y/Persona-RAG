@@ -1,0 +1,3 @@
+# Hallucination Detection in LLMs
+
+LLM hallucinations occur when a model generates information that sounds plausible but is factually incorrect or unsupported by its training data. Detecting hallucinations typically involves three approaches: (1) retrieval-based verification, where generated claims are checked against a knowledge base, (2) self-consistency checks, where the model is asked to regenerate and inconsistencies are flagged, and (3) entailment-based methods, where a separate model judges whether the generated text is supported by provided evidence. In production systems, claim extraction followed by individual verification against source documents is the most reliable approach.

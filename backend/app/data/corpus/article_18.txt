@@ -1,0 +1,3 @@
+# Pydantic for Data Validation in Python
+
+Pydantic is a data validation library that uses Python type annotations to validate and serialize data. In AI applications, Pydantic models define the schema for API requests and responses, ensuring that data flowing through the system is correctly structured. Pydantic v2 introduces significant performance improvements with a Rust core. Key features include automatic type coercion, custom validators, JSON schema generation, and integration with FastAPI for request/response validation. For RAG systems, Pydantic models define schemas for personas, generation requests, claims, and citations.

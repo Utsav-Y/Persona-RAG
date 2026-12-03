@@ -1,0 +1,3 @@
+# SQLAlchemy ORM for Python Applications
+
+SQLAlchemy is a Python SQL toolkit and Object-Relational Mapping library that provides a full suite of enterprise-level data persistence patterns. It allows developers to define database schemas using Python classes and interact with databases using Python objects instead of raw SQL. SQLAlchemy supports multiple database backends including SQLite, PostgreSQL, and MySQL. For prototyping, SQLite provides a zero-configuration file-based database. SQLAlchemy's session management handles transactions automatically, and its query API supports both ORM-style and raw SQL queries.

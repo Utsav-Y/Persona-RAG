@@ -1,0 +1,3 @@
+# Sentence Transformers for Text Embedding
+
+Sentence Transformers is a Python library that provides pre-trained models for generating dense vector representations of text. Unlike word-level embeddings, sentence transformers produce a single vector that captures the semantic meaning of an entire sentence or paragraph. The BAAI/bge-small-en-v1.5 model is a popular choice for its balance of quality and efficiency, producing 384-dimensional embeddings. These embeddings can be used for semantic search, clustering, and retrieval tasks. The library supports both CPU and GPU inference and integrates easily with vector databases like ChromaDB.

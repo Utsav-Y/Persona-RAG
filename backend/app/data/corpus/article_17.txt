@@ -1,0 +1,3 @@
+# Async Python for AI Applications
+
+Asynchronous programming in Python using asyncio allows AI applications to handle multiple concurrent operations efficiently. This is particularly important for RAG pipelines where multiple steps (embedding, retrieval, generation, verification) can sometimes run in parallel. The async/await syntax in Python makes concurrent code readable and maintainable. asyncio.gather is used to run multiple coroutines concurrently, such as verifying multiple claims against different context chunks simultaneously. FastAPI's native async support means these patterns integrate seamlessly with web API endpoints.

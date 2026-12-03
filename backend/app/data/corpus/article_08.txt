@@ -1,0 +1,3 @@
+# FastAPI for Building AI APIs
+
+FastAPI is a modern Python web framework designed for building APIs with automatic documentation. It is async-native, meaning it can handle concurrent requests efficiently, which is crucial for AI applications that may need to call external APIs like Claude or process embeddings. FastAPI automatically generates OpenAPI documentation, supports Pydantic models for request/response validation, and provides dependency injection. For AI applications, FastAPI's async support allows multiple LLM calls or embedding computations to run in parallel, significantly improving throughput.

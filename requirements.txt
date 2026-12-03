@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+groq
+anthropic
+qdrant-client
+fastembed
+SQLAlchemy
+python-dotenv
+pydantic
+pydantic-settings
+textstat
+PyPDF2
+python-multipart
+bs4
+requests
+psycopg2-binary
+ddgs

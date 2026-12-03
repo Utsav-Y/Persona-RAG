@@ -1,0 +1,3 @@
+# TailwindCSS for Rapid UI Development
+
+TailwindCSS is a utility-first CSS framework that enables rapid UI development by providing pre-built utility classes for spacing, colors, typography, and layout. Instead of writing custom CSS, developers compose designs directly in HTML using classes like flex, p-4, text-blue-600, and rounded-lg. Tailwind's JIT compiler generates only the CSS classes actually used, resulting in small production bundles. For AI application frontends, Tailwind excels at building responsive dashboards, card-based layouts, and interactive forms without writing any custom CSS files.

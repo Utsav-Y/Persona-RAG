@@ -1,0 +1,3 @@
+# Understanding Vector Databases
+
+Vector databases are specialized database systems designed to store and query high-dimensional vector embeddings efficiently. Unlike traditional databases that search by exact matches or keyword lookups, vector databases use approximate nearest neighbor (ANN) algorithms to find similar items based on their semantic meaning. Popular vector databases include ChromaDB, Pinecone, Weaviate, and Milvus. ChromaDB is particularly popular for prototyping because it runs locally with zero infrastructure requirements. Vector databases are essential for RAG systems, recommendation engines, and semantic search applications. They typically support metadata filtering alongside vector similarity search.

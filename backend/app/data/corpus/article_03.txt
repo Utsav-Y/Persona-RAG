@@ -1,0 +1,3 @@
+# How Transformer Models Process Text
+
+Transformer models process text through a mechanism called self-attention, which allows every token in an input sequence to attend to every other token. This parallel processing capability is what makes transformers so powerful compared to earlier sequential models like RNNs and LSTMs. The transformer architecture was introduced in the 2017 paper 'Attention Is All You Need' by Vaswani et al. It consists of an encoder and decoder, each made up of multiple layers of multi-head self-attention and feed-forward neural networks. Modern large language models like GPT-4, Claude, and Llama are decoder-only transformers trained on massive text corpora using next-token prediction.

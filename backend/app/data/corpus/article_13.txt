@@ -1,0 +1,3 @@
+# React with Vite for Modern Frontends
+
+Vite is a next-generation frontend build tool that provides extremely fast development server startup and hot module replacement. When combined with React, Vite offers a modern development experience with near-instant feedback loops. Vite uses native ES modules in development and Rollup for production builds, resulting in optimized bundle sizes. The create-vite scaffolding tool quickly sets up a React project with TypeScript support, CSS modules, and other modern features. For AI applications, React's component model pairs well with complex UI requirements like multi-tab result views, real-time generation progress, and interactive persona builders.

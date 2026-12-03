@@ -1,0 +1,3 @@
+# The Flesch-Kincaid Readability Formula
+
+The Flesch-Kincaid readability tests measure how difficult a passage of English text is to understand. The Flesch-Kincaid Grade Level formula calculates the US school grade level needed to understand the text based on average sentence length and average syllables per word. The Flesch Reading Ease score ranges from 0 (very difficult) to 100 (very easy), with most standard content falling between 60-70. In the textstat Python library, these scores can be computed with simple function calls. For persona-aware content generation, the target grade level from the persona profile is compared with the actual grade level of the generated text.

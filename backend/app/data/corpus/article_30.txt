@@ -1,0 +1,3 @@
+# Semantic Search vs. Keyword Search
+
+Semantic search finds documents based on meaning rather than exact keyword matches. While keyword search (like SQL LIKE queries or Elasticsearch) looks for literal string matches, semantic search converts both the query and documents into vector embeddings and finds the most similar vectors. This means a search for 'machine learning' can match documents about 'artificial intelligence' or 'neural networks' even if those exact terms don't appear in the query. For RAG applications, semantic search dramatically improves retrieval quality because user queries often use different words than the source documents to describe the same concepts.

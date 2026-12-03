@@ -1,0 +1,3 @@
+# Claude API: Anthropic's Language Model
+
+Claude is a family of large language models developed by Anthropic. The Claude API provides access to models like Claude Sonnet (optimized for quality) and Claude Haiku (optimized for speed and cost). The API uses a messages format with system prompts, user messages, and assistant responses. Claude excels at following complex instructions, generating structured output like JSON, and maintaining consistency across long conversations. For RAG applications, Claude Sonnet handles quality-sensitive generation while Claude Haiku is ideal for high-volume tasks like claim extraction and verification.

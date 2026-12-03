@@ -1,0 +1,3 @@
+# Audience Persona Modeling for Content
+
+Audience personas are fictional representations of target readers that guide content creation. A persona typically includes expertise level (beginner to expert), preferred tone (formal, casual, technical), target reading level (measured by Flesch-Kincaid grade), areas of interest, and vocabulary preferences. When generating AI content, these attributes are compiled into system prompt constraints that instruct the model to adjust its output. For example, a beginner persona might trigger instructions to avoid jargon and use analogies, while an expert persona would encourage technical depth and precise terminology.

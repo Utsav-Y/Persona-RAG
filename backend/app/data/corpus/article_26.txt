@@ -1,0 +1,3 @@
+# Anthropic Claude's System Prompt Pattern
+
+Claude's system prompt is a special message that sets the model's behavior, role, and constraints for an entire conversation. In RAG applications, the system prompt typically includes: the model's role (e.g., 'You are an expert content writer'), grounding instructions ('base your response only on the provided context'), persona constraints ('write at a grade 8 reading level in a conversational tone'), and output format requirements ('respond with ONLY a JSON object'). System prompts are processed once and cached, making them efficient for repeated calls with different user messages.

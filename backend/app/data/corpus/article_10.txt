@@ -1,0 +1,3 @@
+# Multi-Platform Content Adaptation
+
+Multi-platform content adaptation is the process of transforming a single piece of content into formats optimized for different platforms. A blog post might need to be condensed into a Twitter thread (each tweet under 280 characters), reformatted as a LinkedIn post (professional tone with hashtags), or summarized as a product description (benefit-led, under 150 words). The key principle is to generate one canonical, fact-verified draft first, then adapt it per platform. This approach ensures factual consistency across all versions while meeting each platform's unique constraints.
