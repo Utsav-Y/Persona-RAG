@@ -1,5 +1,7 @@
 # PersonaRAG
 
+**Live Demo:** https://persona--rag.vercel.app/
+
 PersonaRAG is an 8-layer, fact-verified, audience-aware content generation platform built with FastAPI, React, and Groq or Anthropic.
 
 It solves the problem of LLM hallucinations and generic outputs by retrieving verified facts before generating, adapting the tone and depth to a defined audience persona, detecting and removing unsupported claims, citing every fact to its source, and reformatting the content for multiple platforms simultaneously.
